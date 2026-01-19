@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joke Generator</title>
+    <style>
+     body{
+        margin:0px;
+        padding:0px;
+     }
+     .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: rgb(129, 122, 111);
+     }
+     .content{
+        padding: 2em;
+        background-color: lightpink;
+        width: 100%;
+        max-width: 600px;
+        border-radius: 10px;
+        box-shadow:yellow;
+     }
+     .btn{
+       border-radius: 10px;
+       padding: 2em;
+       cursor: pointer;
+       border:rgb(159, 187, 187) solid 3px;
+       color:rgb(166, 3, 31);
+     }
+     .jokes {
+        padding:20px;
+        margin-bottom: 10px;
+        background-color: lightgray;
+     }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <div class="jokes">
+                <h1 class="setup"></h1>
+                <h2 class="punchline"></h2>
+            </div>
+            <button class="btn">Fetch Joke</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
